@@ -168,7 +168,8 @@
   function audible() { return playing && ctx && ctx.state === "running"; }
   var LABELS = {
     ro: { txt: "Ciripit", on: "Oprește ciripitul păsărilor", off: "Pornește ciripitul păsărilor" },
-    ru: { txt: "Птицы", on: "Выключить пение птиц", off: "Включить пение птиц" }
+    ru: { txt: "Птицы", on: "Выключить пение птиц", off: "Включить пение птиц" },
+    en: { txt: "Birdsong", on: "Turn the birdsong off", off: "Turn the birdsong on" }
   };
   function show() {
     var on = audible(), w = LABELS[window.PR_LANG] || LABELS.ro, txt = btn.querySelector(".birds-txt");

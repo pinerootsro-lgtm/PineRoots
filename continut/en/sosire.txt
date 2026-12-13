@@ -1,0 +1,22 @@
+# TEXTELE PAGINII, ÎN ENGLEZĂ
+# Format: cheie: text. Fiecare text stă pe un singur rând.
+# Schimbi doar ce e după primele „:”. Nu modifica numele din stânga.
+
+intro: Everything you need for the road, the gate and the key. Open this page before the last few kilometres, where the signal comes and goes.
+
+pas1-titlu: The key box
+pas1-text: It’s on the wooden fence to the left of the gate, under the sign with the number 3. Enter the code from our message and open the box. Inside you’ll find the key and the gate remote.
+
+pas2-titlu: The gate
+pas2-text: Stop the car in front of the sensors and press button A on the remote. The gate opens outwards.
+pas2-asteptati: Wait until it is fully open and the orange light has gone out. Only then drive in.
+pas2-de-ce: If you pass between the sensors while the gate is still moving, it will close as soon as it finishes opening.
+pas2-daca-titlu: If the gate starts to close anyway
+pas2-daca-1: Drive quickly through both pairs of sensors.
+pas2-daca-2: Or press button A and the gate stops.
+pas2-plecare: Do the same when you leave.
+
+pas3-titlu: The house key
+pas3-text: You’ll find it where the arrow points, by the beam to the right of the front door.
+
+final: We wish you a restful stay. If you have any questions or something isn’t right, just reply to our message.

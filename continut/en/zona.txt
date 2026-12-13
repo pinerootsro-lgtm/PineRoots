@@ -1,0 +1,11 @@
+# CE PUTEȚI FACE ÎN ZONĂ, ÎN ENGLEZĂ
+# Format: Nume | Unde | Descriere  (un rând = un loc)
+# Numele locurilor rămân și în română, ca să le găsească pe hartă și pe indicatoare.
+
+Țâcla Gavrii | Mărișel | The finest viewpoint in Mărișel. A loop of about 4 km with a panorama over the mountains.
+Lake Tarnița | 8 km of water | Clear water, good for walks and quiet.
+Lake Beliș-Fântânele | Someșul Cald | The largest reservoir on the Someșul Cald river. For anglers and nature lovers.
+Mărișel ski slope | in the village | Three runs, a chairlift and night skiing in winter. In summer, bike trails; the chairlift runs at weekends.
+Bride’s Veil Waterfall (Vălul Miresei) | Răchițele | One of the most photographed waterfalls in the Apuseni Mountains.
+Village Museum | Mărișel | Local traditions, including the “Junii Mărișelului” custom, listed as UNESCO heritage.
+ATVs, horse riding, cart rides | on request | ATVs to rent, horse riding in the surroundings and cart rides arranged on request.

@@ -1,0 +1,7 @@
+# DATE ÎN ENGLEZĂ
+# Aici stau doar textele care se traduc. Orele, Wi-Fi-ul, adresa și linkurile
+# se iau din continut/date.txt (româna), ca să nu le schimbi de trei ori.
+# Format: cheie: text
+
+check-in-nota: Need a different time? Just let us know.
+wifi-nota: There are several networks. You can connect to any one with “PineHills” in its name.

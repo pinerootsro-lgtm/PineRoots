@@ -1,0 +1,41 @@
+# CUM MENȚINEM CABANA MEREU CALDĂ, ÎN ENGLEZĂ
+# Format: cheie: text. Când schimbi ceva în continut/caldura.txt, schimbă și aici.
+
+intro: The boiler runs on wood pellets and is fully automatic. In 90% of cases it works on its own, and the pellets in the hopper last for 2 days of heating and hot water.
+
+fapt-1: Boiler | wood pellets, automatic
+fapt-2: Pellets last | 2 days
+fapt-3: After starting | up to 20 min
+fapt-4: Hot water tank | 200 l · 60 °C
+
+oprita-titlu: If the boiler has stopped
+oprita-text: Power cuts happen now and then in the mountains. They can break the boiler’s online connection to the cabin’s manager, and then you may need to start it by hand. Don’t worry, it’s easy.
+
+cheie-titlu: The annex key
+cheie-text: The boiler is in the annex. You’ll find its key where the arrow points, by the beam to the left of the front door.
+
+pornire-titlu: Start the boiler
+pornire-1: Press the power button in the bottom-left corner of the boiler’s screen.
+pornire-2: Swipe the bar that says “Glisați pentru a porni” (swipe to start).
+pornire-3: “CHECK UP” appears on the screen: the boiler has started.
+pornire-video: Starting the boiler by hand.
+
+asteptati-titlu: Give it a little time
+asteptati-text: Within 20 minutes you’ll have hot water, and the house starts to warm up.
+
+apa-titlu: Hot water
+apa-text: Hot water comes from a 200-litre tank set to 60 °C. That’s enough for 8 people × 7-minute hot showers at 45 °C.
+apa-gol: If the hot water does run out, don’t worry: the 200 litres heat up again in 10–15 minutes. Just ask your fellow guests to linger a few minutes over a warm chat with friends or another cup of tea :)
+
+termostate-titlu: The thermostats
+termostate-text: There are two thermostats in the house, usually set to 20 °C. Sometimes earlier guests change the temperature, so we suggest setting one you’re comfortable with as soon as you arrive.
+termostat-parter: Ground floor: in the shelved niche in the wall
+termostat-mansarda: Upstairs: on the hallway window, above the stairs
+termostate-sfat: There are small temperature differences between the bedrooms. That’s why it’s best to keep the hallway thermostat at around 20 °C: then the bedrooms are neither too warm nor too cold.
+
+peleti-titlu: On very cold days
+peleti-text: You may need to top up the pellets. It’s simple:
+peleti-1: Open the lid of the pellet hopper.
+peleti-2: Pour in pellets from the bags provided until the hopper is full.
+peleti-3: Close the lid. That’s it.
+peleti-video: How to open and close the pellet hopper.

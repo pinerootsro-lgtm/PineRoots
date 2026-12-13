@@ -1,0 +1,7 @@
+# DRUMUL PÂNĂ LA POARTĂ, ÎN ENGLEZĂ
+# Format: Titlu | Text  (un rând = o linie din tabel)
+
+Navigation | Google Maps or Waze will take you straight to the gate.
+Road | Paved all the way from the main road to the cabin. Any car will do.
+Signal | It may drop out over the last 10–15 km, depending on your network. That’s normal.
+Shop | The “La Doi Pași” mini-market is in the village, 4 km from the cabin.

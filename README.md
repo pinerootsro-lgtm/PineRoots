@@ -10,7 +10,9 @@ Codul cutiei nu e scris nicăieri în fișiere, pentru că tot ce e aici e publi
 
 **Link în rusă:** https://pinerootsro-lgtm.github.io/PineRoots/?lang=ru
 
-Pagina are comutator RO / RU în antet. Dacă telefonul oaspetelui e setat în rusă, se deschide singură în rusă.
+**Link în engleză:** https://pinerootsro-lgtm.github.io/PineRoots/?lang=en
+
+Pagina are comutator RO / RU / EN în antet. Dacă telefonul oaspetelui e setat în rusă, se deschide singură în rusă; dacă e setat în altă limbă străină (germană, maghiară etc.), se deschide în engleză. Telefoanele setate în engleză rămân pe română, pentru că mulți români își țin telefonul în engleză, așa că oaspeților vorbitori de engleză trimite-le linkul cu `?lang=en`.
 
 ## Cum schimbi conținutul
 
@@ -47,3 +49,7 @@ Reguli simple:
 Textele în rusă stau în `continut/ru/`, cu aceleași nume de fișiere. Când schimbi ceva în română, schimbă și fișierul corespunzător din `continut/ru/`.
 - Orele, Wi-Fi-ul, adresa și linkurile se iau doar din `continut/date.txt`, deci le schimbi o singură dată.
 - Dacă un text lipsește în rusă, pagina îl arată în română, ca să nu rămână gol.
+
+## Varianta în engleză
+
+Textele în engleză stau în `continut/en/`, cu aceleași nume de fișiere. Funcționează la fel ca rusa: când schimbi ceva în română, schimbă și fișierul din `continut/en/`.

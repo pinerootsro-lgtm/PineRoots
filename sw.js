@@ -1,7 +1,7 @@
 /* Keeps the arrival page readable without signal once a guest has opened it.
    Pages and text files: network first (so edits show up), cache when offline.
    Photos: cache first. The video is left to the network. */
-var CACHE = "pineroots-sosire-v4";
+var CACHE = "pineroots-sosire-v5";
 var CORE = [
   "./",
   "./index.html",
@@ -14,6 +14,13 @@ var CORE = [
   "./continut/restaurante.txt",
   "./continut/caldura.txt",
   "./continut/ru/caldura.txt",
+  "./continut/en/date.txt",
+  "./continut/en/sosire.txt",
+  "./continut/en/reguli.txt",
+  "./continut/en/drum.txt",
+  "./continut/en/zona.txt",
+  "./continut/en/restaurante.txt",
+  "./continut/en/caldura.txt",
   "./media/anexa-cheie.jpg",
   "./media/termostat-parter.jpg",
   "./media/termostat-mansarda.jpg",

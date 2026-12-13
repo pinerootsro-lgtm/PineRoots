@@ -1,0 +1,9 @@
+# UNDE MÂNCAȚI, ÎN ENGLEZĂ
+# Format: Nume | Unde | Descriere  (un rând = un restaurant)
+
+Cabana Moților | Mărișel | Soup of the day, a mountain atmosphere and a view.
+Popasul Iancului | Mărișel | Romanian cooking from breakfast to dinner. Good for large groups too.
+După Ski la wU | Mărișel | A small place for a quick meal.
+Colț de Rai | Beliș | Terrace and gazebo with a view. Transylvanian food from local ingredients.
+Tamas Bistro | Săvădisla | Famous for goulash and papanași (Romanian doughnuts with sour cream and jam).
+Gasthaus Spath | Șăndulești | Generous portions, fair prices.

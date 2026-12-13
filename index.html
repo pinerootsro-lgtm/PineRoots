@@ -178,9 +178,9 @@ section.block{scroll-margin-top:76px}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .facts .val{font-family:var(--f-body);font-size:1.05rem;font-weight:600}
 @media (min-width:720px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.sub{display:grid;gap:14px;padding-top:30px;border-top:1px solid var(--line)}
-.sub > p{margin:0;max-width:34rem}
-.sub .path{margin-top:8px}
+.hsub{display:grid;gap:14px;padding-top:30px;border-top:1px solid var(--line)}
+.hsub > p{margin:0;max-width:34rem}
+.hsub .path{margin-top:8px}
 .step-body h4{margin:0;font-family:var(--f-display);font-weight:400;font-size:1.3rem;line-height:1.2}
 ol.mini{margin:0;padding-left:1.4rem;display:grid;gap:6px;max-width:34rem}
 ol.mini li{padding-left:4px}
@@ -262,15 +262,45 @@ ol.mini li::marker{font-family:var(--f-mono);font-size:.9em;color:var(--bronze)}
       annexAlt: "Вход в дом; стрелка показывает, где лежит ключ от пристройки, у балки слева от двери",
       groundAlt: "Термостат на первом этаже, в нише с полками в стене",
       atticAlt: "Термостат на мансарде, на окне в холле над лестницей"
+    },
+    en: {
+      title: "Arriving at PineRoots", region: "Mărișel, Apuseni Mountains", h1: "All the way to the cabin door",
+      maps: "Open in Google Maps", glance: "At a glance",
+      checkin: "Check-in from", checkout: "Check-out by",
+      code: "Key box code", codeMsg: "It’s in our message.", codeChip: "code from message", codeAria: "Code",
+      wifiPass: "Wi-Fi password", network: "Network", password: "Password", copy: "Copy", copied: "Copied",
+      selected: "Text selected. Copy it from your phone’s menu.",
+      roadLbl: "The road", roadH: "Up to the gate", arrLbl: "Arrival", arrH: "From the gate to the door",
+      img1: "The wooden fence by the gate, with the key box under the number 3 sign",
+      vidAria: "The gate opening outwards", vidCap: "The gate opens outwards. Drive in once it has stopped.",
+      img3: "The cabin entrance; an arrow shows where the key is, by the beam to the right of the door",
+      insideLbl: "Inside", rulesLbl: "House rules", rulesH: "Few and simple",
+      zoneLbl: "Around the area ☽\uFE0E", zoneH: "Things to do nearby",
+      foodLbl: "Where to eat ♨\uFE0E", foodH: "Places to eat nearby",
+      phone: "Host’s phone", call: "Call", motto: "Not perfect. Alive.",
+      loading: "Loading…", failed: "The page couldn’t load. Check your connection and reload.", reload: "Reload",
+      langs: "Page language",
+      navAria: "Choose a section", navRoad: "The road", navArrive: "Arrival", navHeat: "Heating", navRules: "Rules",
+      navZone: "The area", navFood: "Where to eat",
+      heatLbl: "Heating and hot water", heatH: "How we keep the cabin warm",
+      annexAlt: "The cabin entrance; the arrow shows where the annex key is, by the beam to the left of the door",
+      groundAlt: "The ground-floor thermostat, in the shelved niche in the wall",
+      atticAlt: "The upstairs thermostat, on the hallway window above the stairs"
     }
   };
 
   function initialLang(){
-    var m = /[?&]lang=(ro|ru)\b/i.exec(location.search) || /^#(ro|ru)$/i.exec(location.hash);
+    var m = /[?&]lang=(ro|ru|en)\b/i.exec(location.search) || /^#(ro|ru|en)$/i.exec(location.hash);
     if (m) return m[1].toLowerCase();
-    try { var s = localStorage.getItem(LANG_KEY); if (s === "ro" || s === "ru") return s; } catch (e) {}
-    var n = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-    return /^ru/i.test(n) ? "ru" : "ro";
+    try { var s = localStorage.getItem(LANG_KEY); if (STR[s]) return s; } catch (e) {}
+    var list = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""])
+      .map(function(x){ return String(x).toLowerCase(); });
+    if (list.some(function(x){ return x.indexOf("ro") === 0; })) return "ro";
+    if (list[0].indexOf("ru") === 0) return "ru";
+    /* many Romanian phones are set to English, so English-set phones stay on Romanian;
+       other foreign languages get English */
+    if (list[0] && list[0].indexOf("en") !== 0) return "en";
+    return "ro";
   }
   var lang = initialLang();
   var L = STR[lang];
@@ -391,22 +421,22 @@ ol.mini li::marker{font-family:var(--f-mono);font-size:.9em;color:var(--bronze)}
         '<div class="block-head"><span class="lbl">' + L.heatLbl + "</span><h2>" + L.heatH + "</h2></div>" +
         '<p class="lead">' + h("intro") + "</p>" +
         (facts ? '<div class="facts">' + facts + "</div>" : "") +
-        '<div class="sub"><h3>' + h("oprita-titlu") + "</h3><p>" + h("oprita-text") + "</p>" +
+        '<div class="hsub"><h3>' + h("oprita-titlu") + "</h3><p>" + h("oprita-text") + "</p>" +
           '<ol class="path">' +
             step(1, h("cheie-titlu"), "<p>" + h("cheie-text") + '</p><figure class="photo"><img src="media/anexa-cheie.jpg" width="900" height="720" alt="' + L.annexAlt + '" loading="lazy"></figure>') +
             step(2, h("pornire-titlu"), '<ol class="mini">' + li("pornire-1") + li("pornire-2") + li("pornire-3") + "</ol>" + clip("media/centrala-pornire.mp4", "media/centrala-pornire-poster.jpg", h("pornire-video"))) +
             step(3, h("asteptati-titlu"), "<p>" + h("asteptati-text") + "</p>") +
           "</ol>" +
         "</div>" +
-        '<div class="sub"><h3>' + h("apa-titlu") + "</h3><p>" + h("apa-text") + "</p>" + (H["apa-gol"] ? '<p class="note">' + h("apa-gol") + "</p>" : "") + "</div>" +
-        '<div class="sub"><h3>' + h("termostate-titlu") + "</h3><p>" + h("termostate-text") + "</p>" +
+        '<div class="hsub"><h3>' + h("apa-titlu") + "</h3><p>" + h("apa-text") + "</p>" + (H["apa-gol"] ? '<p class="note">' + h("apa-gol") + "</p>" : "") + "</div>" +
+        '<div class="hsub"><h3>' + h("termostate-titlu") + "</h3><p>" + h("termostate-text") + "</p>" +
           '<div class="thermos">' +
             '<figure><img src="media/termostat-parter.jpg" width="720" height="734" alt="' + L.groundAlt + '" loading="lazy"><figcaption>' + h("termostat-parter") + "</figcaption></figure>" +
             '<figure><img src="media/termostat-mansarda.jpg" width="720" height="600" alt="' + L.atticAlt + '" loading="lazy"><figcaption>' + h("termostat-mansarda") + "</figcaption></figure>" +
           "</div>" +
           (H["termostate-sfat"] ? '<p class="note">' + h("termostate-sfat") + "</p>" : "") +
         "</div>" +
-        '<div class="sub"><h3>' + h("peleti-titlu") + "</h3><p>" + h("peleti-text") + '</p><ol class="mini">' + li("peleti-1") + li("peleti-2") + li("peleti-3") + "</ol>" +
+        '<div class="hsub"><h3>' + h("peleti-titlu") + "</h3><p>" + h("peleti-text") + '</p><ol class="mini">' + li("peleti-1") + li("peleti-2") + li("peleti-3") + "</ol>" +
           clip("media/peleti-rezervor.mp4", "media/peleti-rezervor-poster.jpg", h("peleti-video")) +
         "</div>" +
       "</section>";
@@ -419,7 +449,7 @@ ol.mini li::marker{font-family:var(--f-mono);font-size:.9em;color:var(--bronze)}
       "</div></nav>";
 
     var langs = '<div class="langs" role="group" aria-label="' + L.langs + '">' +
-      ["ro", "ru"].map(function(l){
+      ["ro", "ru", "en"].map(function(l){
         return '<button type="button" data-lang="' + l + '" lang="' + l + '" aria-pressed="' + (l === lang) + '">' + l.toUpperCase() + "</button>";
       }).join("") + "</div>";
 
@@ -513,7 +543,7 @@ ol.mini li::marker{font-family:var(--f-mono);font-size:.9em;color:var(--bronze)}
   }
   function goToHash(){
     var id = (location.hash || "").slice(1);
-    if (!/^[a-z]+$/.test(id) || id === "ro" || id === "ru") return;
+    if (!/^[a-z]+$/.test(id) || STR[id]) return;
     var el = document.getElementById(id);
     if (el) el.scrollIntoView();
   }
